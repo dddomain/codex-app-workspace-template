@@ -1,0 +1,9 @@
+# アプリレベルの Codex 既定値。
+# アプリ固有ルールは AGENTS.md に書く。このファイルは Codex が対応する設定だけに限定する。
+
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = false
+

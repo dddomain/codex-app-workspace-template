@@ -1,0 +1,13 @@
+# ワークスペースレベルの Codex 既定値。
+# 安全寄りに保つ。アプリ固有プロジェクトでは、必要に応じてより狭い設定を追加する。
+
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[agents]
+max_threads = 6
+max_depth = 1
+
+[sandbox_workspace_write]
+network_access = false
+
